@@ -1,0 +1,113 @@
+{
+ "level": "c2",
+ "day": 1,
+ "count": 15,
+ "format": "mp3 mono 24kHz 64kbps",
+ "lines": [
+  {
+   "line": 1,
+   "file": "day01-line001.mp3",
+   "sentence_id": "c2-day01-s01",
+   "en": "What distinguishes mastery from mere fluency is not the absence of mistakes, but the presence of choice.",
+   "bytes": 57600
+  },
+  {
+   "line": 2,
+   "file": "day01-line002.mp3",
+   "sentence_id": "c2-day01-s02",
+   "en": "It is one thing to speak correctly; it is another, altogether finer thing, to speak appropriately.",
+   "bytes": 50496
+  },
+  {
+   "line": 3,
+   "file": "day01-line003.mp3",
+   "sentence_id": "c2-day01-s03",
+   "en": "Were fluency simply a matter of speed, the fastest talkers would be the best speakers, and they are not.",
+   "bytes": 51648
+  },
+  {
+   "line": 4,
+   "file": "day01-line004.mp3",
+   "sentence_id": "c2-day01-s04",
+   "en": "However long the journey, the last mile of mastery is walked alone, without a teacher to correct you.",
+   "bytes": 52992
+  },
+  {
+   "line": 5,
+   "file": "day01-line005.mp3",
+   "sentence_id": "c2-day01-s05",
+   "en": "Not until a word has betrayed you in public do you truly begin to own it.",
+   "bytes": 39936
+  },
+  {
+   "line": 6,
+   "file": "day01-line006.mp3",
+   "sentence_id": "c2-day01-s06",
+   "en": "It is said that the master has failed more times than the beginner has even tried.",
+   "bytes": 36480
+  },
+  {
+   "line": 7,
+   "file": "day01-line007.mp3",
+   "sentence_id": "c2-day01-s07",
+   "en": "What the beginner calls talent is usually nothing more than ten thousand hours the audience never saw.",
+   "bytes": 53184
+  },
+  {
+   "line": 8,
+   "file": "day01-line008.mp3",
+   "sentence_id": "c2-day01-s08",
+   "en": "The difference between 'good' and 'good enough' is where mastery quietly lives.",
+   "bytes": 45696
+  },
+  {
+   "line": 9,
+   "file": "day01-line009.mp3",
+   "sentence_id": "c2-day01-s09",
+   "en": "Little does the fluent speaker remember of the thousand awkward sentences that built their fluency.",
+   "bytes": 51456
+  },
+  {
+   "line": 10,
+   "file": "day01-line010.mp3",
+   "sentence_id": "c2-day01-s10",
+   "en": "Rarely does mastery announce itself; it simply arrives, one ordinary morning, and stays.",
+   "bytes": 53952
+  },
+  {
+   "line": 11,
+   "file": "day01-line011.mp3",
+   "sentence_id": "c2-day01-s11",
+   "en": "What the native speaker hears in your sentence is never the mistake you made, but the choice you did not know you had.",
+   "bytes": 52992
+  },
+  {
+   "line": 12,
+   "file": "day01-line012.mp3",
+   "sentence_id": "c2-day01-s12",
+   "en": "It is at the point where rules end that style begins, and no textbook has ever mapped that border.",
+   "bytes": 54144
+  },
+  {
+   "line": 13,
+   "file": "day01-line013.mp3",
+   "sentence_id": "c2-day01-s13",
+   "en": "Were mastery a destination, the masters would have arrived long ago; they insist, instead, that they are still walking.",
+   "bytes": 63936
+  },
+  {
+   "line": 14,
+   "file": "day01-line014.mp3",
+   "sentence_id": "c2-day01-s14",
+   "en": "Not until you can be wrong on purpose, for effect, have you finished learning how to be right.",
+   "bytes": 50304
+  },
+  {
+   "line": 15,
+   "file": "day01-line015.mp3",
+   "sentence_id": "c2-day01-s15",
+   "en": "However complete your command of the language, there remains one more room to enter: the one where jokes live.",
+   "bytes": 58176
+  }
+ ]
+}

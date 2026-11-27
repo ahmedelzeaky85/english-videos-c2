@@ -1,0 +1,113 @@
+{
+ "level": "c2",
+ "day": 3,
+ "count": 15,
+ "format": "mp3 mono 24kHz 64kbps",
+ "lines": [
+  {
+   "line": 1,
+   "file": "day03-line001.mp3",
+   "sentence_id": "c2-day03-s01",
+   "en": "What the great speakers knew was that an audience remembers rhythm long after it forgets reason.",
+   "bytes": 55872
+  },
+  {
+   "line": 2,
+   "file": "day03-line002.mp3",
+   "sentence_id": "c2-day03-s02",
+   "en": "It is not the argument that moves the crowd, but the moment the crowd feels the argument is its own.",
+   "bytes": 51072
+  },
+  {
+   "line": 3,
+   "file": "day03-line003.mp3",
+   "sentence_id": "c2-day03-s03",
+   "en": "Were the speech stripped of its repetitions, its famous final line would stand on nothing.",
+   "bytes": 43392
+  },
+  {
+   "line": 4,
+   "file": "day03-line004.mp3",
+   "sentence_id": "c2-day03-s04",
+   "en": "However true the facts, a speech without music is a lecture, and the audience can tell.",
+   "bytes": 51648
+  },
+  {
+   "line": 5,
+   "file": "day03-line005.mp3",
+   "sentence_id": "c2-day03-s05",
+   "en": "Not until the hall fell silent did he begin, for silence, he knew, was the first sentence.",
+   "bytes": 49536
+  },
+  {
+   "line": 6,
+   "file": "day03-line006.mp3",
+   "sentence_id": "c2-day03-s06",
+   "en": "We shall not tire, we shall not falter, and we shall not fail: three beats, and the country rose.",
+   "bytes": 58176
+  },
+  {
+   "line": 7,
+   "file": "day03-line007.mp3",
+   "sentence_id": "c2-day03-s07",
+   "en": "It is the pause, not the word, that gives the word its weight.",
+   "bytes": 35904
+  },
+  {
+   "line": 8,
+   "file": "day03-line008.mp3",
+   "sentence_id": "c2-day03-s08",
+   "en": "What the senator omitted from his speech was louder than anything in it, and everyone heard it.",
+   "bytes": 48768
+  },
+  {
+   "line": 9,
+   "file": "day03-line009.mp3",
+   "sentence_id": "c2-day03-s09",
+   "en": "Little did the audience suspect that the moving story had been borrowed, word for word, from a novel.",
+   "bytes": 49152
+  },
+  {
+   "line": 10,
+   "file": "day03-line010.mp3",
+   "sentence_id": "c2-day03-s10",
+   "en": "Rarely has so much been promised so beautifully by so few with so little intention of doing it.",
+   "bytes": 61248
+  },
+  {
+   "line": 11,
+   "file": "day03-line011.mp3",
+   "sentence_id": "c2-day03-s11",
+   "en": "What the crowd roared for was not the promise but the crescendo; the promise was merely where it landed.",
+   "bytes": 56640
+  },
+  {
+   "line": 12,
+   "file": "day03-line012.mp3",
+   "sentence_id": "c2-day03-s12",
+   "en": "It is a dangerous gift, the ability to make people feel certain; it has served saints and swindlers equally well.",
+   "bytes": 61248
+  },
+  {
+   "line": 13,
+   "file": "day03-line013.mp3",
+   "sentence_id": "c2-day03-s13",
+   "en": "Were the speech read in silence from a page, it would persuade no one; spoken at dusk, it moved a nation.",
+   "bytes": 61824
+  },
+  {
+   "line": 14,
+   "file": "day03-line014.mp3",
+   "sentence_id": "c2-day03-s14",
+   "en": "Not until the third repetition does the ear accept the phrase as truth; the great speakers all knew this.",
+   "bytes": 54144
+  },
+  {
+   "line": 15,
+   "file": "day03-line015.mp3",
+   "sentence_id": "c2-day03-s15",
+   "en": "However prepared the script, the sentence that history quotes is usually the one the speaker added on the steps.",
+   "bytes": 56640
+  }
+ ]
+}

@@ -1,0 +1,113 @@
+{
+ "level": "c2",
+ "day": 4,
+ "count": 15,
+ "format": "mp3 mono 24kHz 64kbps",
+ "lines": [
+  {
+   "line": 1,
+   "file": "day04-line001.mp3",
+   "sentence_id": "c2-day04-s01",
+   "en": "What the novel knows that the newspaper never will is that the truth of a life lies in its details.",
+   "bytes": 54912
+  },
+  {
+   "line": 2,
+   "file": "day04-line002.mp3",
+   "sentence_id": "c2-day04-s02",
+   "en": "It is said that all happy families are alike, but every unhappy family is unhappy in its own way.",
+   "bytes": 60480
+  },
+  {
+   "line": 3,
+   "file": "day04-line003.mp3",
+   "sentence_id": "c2-day04-s03",
+   "en": "Were the hero flawless, the novel would end at page ten, for perfection has no story to tell.",
+   "bytes": 57024
+  },
+  {
+   "line": 4,
+   "file": "day04-line004.mp3",
+   "sentence_id": "c2-day04-s04",
+   "en": "However old the poem, it waits patiently to happen to someone new.",
+   "bytes": 37056
+  },
+  {
+   "line": 5,
+   "file": "day04-line005.mp3",
+   "sentence_id": "c2-day04-s05",
+   "en": "Not until the final page do we understand that the book has been reading us.",
+   "bytes": 40704
+  },
+  {
+   "line": 6,
+   "file": "day04-line006.mp3",
+   "sentence_id": "c2-day04-s06",
+   "en": "It is the mark of a great sentence that, once read, it cannot be unread.",
+   "bytes": 43008
+  },
+  {
+   "line": 7,
+   "file": "day04-line007.mp3",
+   "sentence_id": "c2-day04-s07",
+   "en": "What the reader brings to the book is half the book, and every reader brings a different half.",
+   "bytes": 46080
+  },
+  {
+   "line": 8,
+   "file": "day04-line008.mp3",
+   "sentence_id": "c2-day04-s08",
+   "en": "The library, quiet as it was, held more arguments than the parliament next door.",
+   "bytes": 41472
+  },
+  {
+   "line": 9,
+   "file": "day04-line009.mp3",
+   "sentence_id": "c2-day04-s09",
+   "en": "Little is written about the years a masterpiece spends in a drawer, waiting for the world to catch up.",
+   "bytes": 46080
+  },
+  {
+   "line": 10,
+   "file": "day04-line010.mp3",
+   "sentence_id": "c2-day04-s10",
+   "en": "Rarely does a writer choose their best book; it is chosen for them, later, by strangers.",
+   "bytes": 49344
+  },
+  {
+   "line": 11,
+   "file": "day04-line011.mp3",
+   "sentence_id": "c2-day04-s11",
+   "en": "What the critic dismissed as unreadable in 1850 is read today in schools, which says more about critics than about books.",
+   "bytes": 66048
+  },
+  {
+   "line": 12,
+   "file": "day04-line012.mp3",
+   "sentence_id": "c2-day04-s12",
+   "en": "It is the second reading that reveals the book; the first reading only reveals the reader.",
+   "bytes": 43584
+  },
+  {
+   "line": 13,
+   "file": "day04-line013.mp3",
+   "sentence_id": "c2-day04-s13",
+   "en": "Were every great book understood at once, there would be no reason to grow older with a library.",
+   "bytes": 50304
+  },
+  {
+   "line": 14,
+   "file": "day04-line014.mp3",
+   "sentence_id": "c2-day04-s14",
+   "en": "Not until the author died did the world open the drawer and find the novel that would define the century.",
+   "bytes": 53568
+  },
+  {
+   "line": 15,
+   "file": "day04-line015.mp3",
+   "sentence_id": "c2-day04-s15",
+   "en": "However small the village in the novel, the whole human race passes through it by the final chapter.",
+   "bytes": 47424
+  }
+ ]
+}

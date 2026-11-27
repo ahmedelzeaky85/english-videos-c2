@@ -1,0 +1,113 @@
+{
+ "level": "c2",
+ "day": 5,
+ "count": 15,
+ "format": "mp3 mono 24kHz 64kbps",
+ "lines": [
+  {
+   "line": 1,
+   "file": "day05-line001.mp3",
+   "sentence_id": "c2-day05-s01",
+   "en": "What survives translation is the meaning; what dies in it is often the music.",
+   "bytes": 42432
+  },
+  {
+   "line": 2,
+   "file": "day05-line002.mp3",
+   "sentence_id": "c2-day05-s02",
+   "en": "It is said that translation is the art of failure, practised beautifully.",
+   "bytes": 38016
+  },
+  {
+   "line": 3,
+   "file": "day05-line003.mp3",
+   "sentence_id": "c2-day05-s03",
+   "en": "Were the proverb translated word for word, it would survive the journey and lose the destination.",
+   "bytes": 53376
+  },
+  {
+   "line": 4,
+   "file": "day05-line004.mp3",
+   "sentence_id": "c2-day05-s04",
+   "en": "However faithful the translator, something always escapes, like heat from an old house.",
+   "bytes": 48000
+  },
+  {
+   "line": 5,
+   "file": "day05-line005.mp3",
+   "sentence_id": "c2-day05-s05",
+   "en": "Not until you have translated a love letter do you understand how much of love is local.",
+   "bytes": 45888
+  },
+  {
+   "line": 6,
+   "file": "day05-line006.mp3",
+   "sentence_id": "c2-day05-s06",
+   "en": "It is the translator's curse to be essential and invisible at the same time.",
+   "bytes": 47808
+  },
+  {
+   "line": 7,
+   "file": "day05-line007.mp3",
+   "sentence_id": "c2-day05-s07",
+   "en": "What the audience applauded was the poem twice removed: once from its language, once from its century.",
+   "bytes": 59520
+  },
+  {
+   "line": 8,
+   "file": "day05-line008.mp3",
+   "sentence_id": "c2-day05-s08",
+   "en": "The pun defeated three translators; the fourth simply replaced it with a different pun, and was praised for accuracy.",
+   "bytes": 61824
+  },
+  {
+   "line": 9,
+   "file": "day05-line009.mp3",
+   "sentence_id": "c2-day05-s09",
+   "en": "Little is said of the translator's quiet treasons, committed nightly in the name of loyalty.",
+   "bytes": 50304
+  },
+  {
+   "line": 10,
+   "file": "day05-line010.mp3",
+   "sentence_id": "c2-day05-s10",
+   "en": "Rarely is a great translation read aloud in its original; it lives, instead, a second life.",
+   "bytes": 50688
+  },
+  {
+   "line": 11,
+   "file": "day05-line011.mp3",
+   "sentence_id": "c2-day05-s11",
+   "en": "What the subtitle loses, the actor's eyes return; translation is a relay, not a solo race.",
+   "bytes": 57984
+  },
+  {
+   "line": 12,
+   "file": "day05-line012.mp3",
+   "sentence_id": "c2-day05-s12",
+   "en": "It is possible to translate every word correctly and still betray the sentence completely.",
+   "bytes": 47232
+  },
+  {
+   "line": 13,
+   "file": "day05-line013.mp3",
+   "sentence_id": "c2-day05-s13",
+   "en": "Were the perfect translation to exist, learning languages would be a hobby rather than a doorway.",
+   "bytes": 48768
+  },
+  {
+   "line": 14,
+   "file": "day05-line014.mp3",
+   "sentence_id": "c2-day05-s14",
+   "en": "Not until the joke lands in the second language does the translator permit themselves to breathe.",
+   "bytes": 47040
+  },
+  {
+   "line": 15,
+   "file": "day05-line015.mp3",
+   "sentence_id": "c2-day05-s15",
+   "en": "However skilled the translator, the reader always hears an echo of an echo, and knows it.",
+   "bytes": 46848
+  }
+ ]
+}

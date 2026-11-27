@@ -1,0 +1,113 @@
+{
+ "level": "c2",
+ "day": 2,
+ "count": 15,
+ "format": "mp3 mono 24kHz 64kbps",
+ "lines": [
+  {
+   "line": 1,
+   "file": "day02-line001.mp3",
+   "sentence_id": "c2-day02-s01",
+   "en": "What the diplomat calls constructive ambiguity, the rest of us call not answering the question.",
+   "bytes": 48576
+  },
+  {
+   "line": 2,
+   "file": "day02-line002.mp3",
+   "sentence_id": "c2-day02-s02",
+   "en": "It is sometimes the duty of a sentence to mean two things at once, and to mean both sincerely.",
+   "bytes": 48000
+  },
+  {
+   "line": 3,
+   "file": "day02-line003.mp3",
+   "sentence_id": "c2-day02-s03",
+   "en": "Were every statement to carry only one meaning, poetry would be impossible and diplomacy unemployed.",
+   "bytes": 56640
+  },
+  {
+   "line": 4,
+   "file": "day02-line004.mp3",
+   "sentence_id": "c2-day02-s04",
+   "en": "However clear the wording, a determined reader can find ambiguity in a stop sign.",
+   "bytes": 42240
+  },
+  {
+   "line": 5,
+   "file": "day02-line005.mp3",
+   "sentence_id": "c2-day02-s05",
+   "en": "Not until the meeting ended did anyone realize that both sides had agreed to different things.",
+   "bytes": 48576
+  },
+  {
+   "line": 6,
+   "file": "day02-line006.mp3",
+   "sentence_id": "c2-day02-s06",
+   "en": "The phrase 'let us know if you need anything' hovers beautifully between an offer and a goodbye.",
+   "bytes": 48576
+  },
+  {
+   "line": 7,
+   "file": "day02-line007.mp3",
+   "sentence_id": "c2-day02-s07",
+   "en": "It is the ambiguity of the will, not its wording, that has kept the lawyers employed for a decade.",
+   "bytes": 51072
+  },
+  {
+   "line": 8,
+   "file": "day02-line008.mp3",
+   "sentence_id": "c2-day02-s08",
+   "en": "What she meant by 'fine' was, on this occasion, anything but fine.",
+   "bytes": 42048
+  },
+  {
+   "line": 9,
+   "file": "day02-line009.mp3",
+   "sentence_id": "c2-day02-s09",
+   "en": "Little is more carefully engineered than the vagueness of a politician's promise.",
+   "bytes": 43776
+  },
+  {
+   "line": 10,
+   "file": "day02-line010.mp3",
+   "sentence_id": "c2-day02-s10",
+   "en": "Rarely does a sentence admit two readings by accident; more often, someone worked hard to hide the second.",
+   "bytes": 52416
+  },
+  {
+   "line": 11,
+   "file": "day02-line011.mp3",
+   "sentence_id": "c2-day02-s11",
+   "en": "What the contract says, what it means, and what the court will one day decide it meant are three separate documents.",
+   "bytes": 65088
+  },
+  {
+   "line": 12,
+   "file": "day02-line012.mp3",
+   "sentence_id": "c2-day02-s12",
+   "en": "It is no accident that the most important word in diplomacy is a pause.",
+   "bytes": 39552
+  },
+  {
+   "line": 13,
+   "file": "day02-line013.mp3",
+   "sentence_id": "c2-day02-s13",
+   "en": "Were the answer simply 'yes' or 'no', he would have given it; the fog was the message.",
+   "bytes": 49344
+  },
+  {
+   "line": 14,
+   "file": "day02-line014.mp3",
+   "sentence_id": "c2-day02-s14",
+   "en": "Not until both delegations claimed victory did the reporters understand that the wording had been built for exactly that.",
+   "bytes": 57216
+  },
+  {
+   "line": 15,
+   "file": "day02-line015.mp3",
+   "sentence_id": "c2-day02-s15",
+   "en": "However innocent the question sounds, ask who benefits from its ambiguity before you answer it.",
+   "bytes": 49344
+  }
+ ]
+}
