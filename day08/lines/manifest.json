@@ -1,0 +1,113 @@
+{
+ "level": "c2",
+ "day": 8,
+ "count": 15,
+ "format": "mp3 mono 24kHz 64kbps",
+ "lines": [
+  {
+   "line": 1,
+   "file": "day08-line001.mp3",
+   "sentence_id": "c2-day08-s01",
+   "en": "What an accent betrays is not ignorance, but geography; and geography is nobody's fault.",
+   "bytes": 58560
+  },
+  {
+   "line": 2,
+   "file": "day08-line002.mp3",
+   "sentence_id": "c2-day08-s02",
+   "en": "It is said that a language is a dialect with an army and a navy.",
+   "bytes": 37632
+  },
+  {
+   "line": 3,
+   "file": "day08-line003.mp3",
+   "sentence_id": "c2-day08-s03",
+   "en": "Were everyone to speak with the same accent, we would lose the music of a thousand places.",
+   "bytes": 45120
+  },
+  {
+   "line": 4,
+   "file": "day08-line004.mp3",
+   "sentence_id": "c2-day08-s04",
+   "en": "However standard the standard may claim to be, it was once somebody's provincial way of talking.",
+   "bytes": 47232
+  },
+  {
+   "line": 5,
+   "file": "day08-line005.mp3",
+   "sentence_id": "c2-day08-s05",
+   "en": "Not until you leave home do you discover that you, too, have an accent.",
+   "bytes": 36672
+  },
+  {
+   "line": 6,
+   "file": "day08-line006.mp3",
+   "sentence_id": "c2-day08-s06",
+   "en": "What the listener hears in the first three seconds - class, region, education - has little to do with what is said next.",
+   "bytes": 64704
+  },
+  {
+   "line": 7,
+   "file": "day08-line007.mp3",
+   "sentence_id": "c2-day08-s07",
+   "en": "The grandmother's dialect, mocked by the grandchildren, turned out to hold words the dictionary had lost.",
+   "bytes": 50304
+  },
+  {
+   "line": 8,
+   "file": "day08-line008.mp3",
+   "sentence_id": "c2-day08-s08",
+   "en": "It is a quiet form of wealth to know two dialects and to know when to spend each.",
+   "bytes": 44736
+  },
+  {
+   "line": 9,
+   "file": "day08-line009.mp3",
+   "sentence_id": "c2-day08-s09",
+   "en": "Little unites a nation and divides it quite like the way it speaks.",
+   "bytes": 37248
+  },
+  {
+   "line": 10,
+   "file": "day08-line010.mp3",
+   "sentence_id": "c2-day08-s10",
+   "en": "Rarely does anyone hear their own accent; it is the one sound in the world invisible to its maker.",
+   "bytes": 53760
+  },
+  {
+   "line": 11,
+   "file": "day08-line011.mp3",
+   "sentence_id": "c2-day08-s11",
+   "en": "What the market vendor and the professor share is a language; what divides them is fifty meters of pronunciation.",
+   "bytes": 58752
+  },
+  {
+   "line": 12,
+   "file": "day08-line012.mp3",
+   "sentence_id": "c2-day08-s12",
+   "en": "It is a strange loyalty that makes us defend our dialect against our cousins and defend our cousins against everyone else.",
+   "bytes": 55872
+  },
+  {
+   "line": 13,
+   "file": "day08-line013.mp3",
+   "sentence_id": "c2-day08-s13",
+   "en": "Were accents ranked by beauty, every region would vote for itself, and every region would be right.",
+   "bytes": 52800
+  },
+  {
+   "line": 14,
+   "file": "day08-line014.mp3",
+   "sentence_id": "c2-day08-s14",
+   "en": "Not until the job interview did he learn that his grandmother's way of speaking was called 'unprofessional'.",
+   "bytes": 47424
+  },
+  {
+   "line": 15,
+   "file": "day08-line015.mp3",
+   "sentence_id": "c2-day08-s15",
+   "en": "However often the standard language wins on paper, the dialect wins at dinner, and dinner is where life happens.",
+   "bytes": 61248
+  }
+ ]
+}

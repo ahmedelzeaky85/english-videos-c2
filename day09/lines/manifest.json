@@ -1,0 +1,113 @@
+{
+ "level": "c2",
+ "day": 9,
+ "count": 15,
+ "format": "mp3 mono 24kHz 64kbps",
+ "lines": [
+  {
+   "line": 1,
+   "file": "day09-line001.mp3",
+   "sentence_id": "c2-day09-s01",
+   "en": "What the law says and what the law means occupy adjacent rooms, and the lawyers hold the keys.",
+   "bytes": 51264
+  },
+  {
+   "line": 2,
+   "file": "day09-line002.mp3",
+   "sentence_id": "c2-day09-s02",
+   "en": "It is in the commas of a contract that fortunes are lost and empires quietly change hands.",
+   "bytes": 48768
+  },
+  {
+   "line": 3,
+   "file": "day09-line003.mp3",
+   "sentence_id": "c2-day09-s03",
+   "en": "Were the law written in plain language, it would be clearer to the people and poorer in loopholes.",
+   "bytes": 47808
+  },
+  {
+   "line": 4,
+   "file": "day09-line004.mp3",
+   "sentence_id": "c2-day09-s04",
+   "en": "However precise the statute, a determined mind can drive a carriage through its definitions.",
+   "bytes": 42240
+  },
+  {
+   "line": 5,
+   "file": "day09-line005.mp3",
+   "sentence_id": "c2-day09-s05",
+   "en": "Not until the word 'reasonable' is defined does any clause containing it mean anything at all.",
+   "bytes": 45504
+  },
+  {
+   "line": 6,
+   "file": "day09-line006.mp3",
+   "sentence_id": "c2-day09-s06",
+   "en": "It is a principle older than most parliaments that ignorance of the law excuses no one.",
+   "bytes": 47616
+  },
+  {
+   "line": 7,
+   "file": "day09-line007.mp3",
+   "sentence_id": "c2-day09-s07",
+   "en": "What the witness swore to tell was the truth, the whole truth, and nothing but the truth - three promises, not one.",
+   "bytes": 62784
+  },
+  {
+   "line": 8,
+   "file": "day09-line008.mp3",
+   "sentence_id": "c2-day09-s08",
+   "en": "The contract's silence on the matter was, the judge ruled, itself a form of speech.",
+   "bytes": 37440
+  },
+  {
+   "line": 9,
+   "file": "day09-line009.mp3",
+   "sentence_id": "c2-day09-s09",
+   "en": "Little in legal language is decorative; every 'heretofore' was purchased with someone's lawsuit.",
+   "bytes": 55488
+  },
+  {
+   "line": 10,
+   "file": "day09-line010.mp3",
+   "sentence_id": "c2-day09-s10",
+   "en": "Rarely is justice blind; more often, she is reading the fine print with both eyes open.",
+   "bytes": 52992
+  },
+  {
+   "line": 11,
+   "file": "day09-line011.mp3",
+   "sentence_id": "c2-day09-s11",
+   "en": "What the loophole rewards is not cleverness but patience: the willingness to read the same sentence forty times.",
+   "bytes": 59328
+  },
+  {
+   "line": 12,
+   "file": "day09-line012.mp3",
+   "sentence_id": "c2-day09-s12",
+   "en": "It is the lawyer's art to argue both that the contract is perfectly clear and that it cannot possibly mean that.",
+   "bytes": 64896
+  },
+  {
+   "line": 13,
+   "file": "day09-line013.mp3",
+   "sentence_id": "c2-day09-s13",
+   "en": "Were 'reasonable doubt' ever precisely defined, a thousand trials would need to be retried by morning.",
+   "bytes": 49536
+  },
+  {
+   "line": 14,
+   "file": "day09-line014.mp3",
+   "sentence_id": "c2-day09-s14",
+   "en": "Not until the inheritance was divided did the family discover what the word 'issue' had been hiding all along.",
+   "bytes": 55296
+  },
+  {
+   "line": 15,
+   "file": "day09-line015.mp3",
+   "sentence_id": "c2-day09-s15",
+   "en": "However dry the legal text, somewhere inside it is a story of someone who lost everything to a comma.",
+   "bytes": 56448
+  }
+ ]
+}
