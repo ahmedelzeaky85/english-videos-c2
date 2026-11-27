@@ -1,0 +1,188 @@
+{
+ "level": "C2",
+ "day": 12,
+ "count": 30,
+ "format": "mp3 mono 24kHz 64kbps",
+ "lines": [
+  {
+   "line": 1,
+   "file": "day12-line001.mp3",
+   "en": "Hi Omar! Why are you staring at the clouds?",
+   "bytes": 26112
+  },
+  {
+   "line": 2,
+   "file": "day12-line002.mp3",
+   "en": "Hi Sara. What the child sees in the clouds, the adult has been trained not to mention. I am retraining.",
+   "bytes": 69504
+  },
+  {
+   "line": 3,
+   "file": "day12-line003.mp3",
+   "en": "It is no accident that we speak of time in terms of money: we spend it, we waste it, we run out of it.",
+   "bytes": 63744
+  },
+  {
+   "line": 4,
+   "file": "day12-line004.mp3",
+   "en": "However dead a metaphor may seem - the leg of a table, the mouth of a river - it once startled someone.",
+   "bytes": 63552
+  },
+  {
+   "line": 5,
+   "file": "day12-line005.mp3",
+   "en": "Your accent sounds different today, by the way.",
+   "bytes": 22272
+  },
+  {
+   "line": 6,
+   "file": "day12-line006.mp3",
+   "en": "My cousins from the south are visiting. Not until you leave home do you discover that you, too, have an accent.",
+   "bytes": 52224
+  },
+  {
+   "line": 7,
+   "file": "day12-line007.mp3",
+   "en": "What an accent betrays is not ignorance, but geography; and geography is nobody's fault.",
+   "bytes": 54912
+  },
+  {
+   "line": 8,
+   "file": "day12-line008.mp3",
+   "en": "It is a quiet form of wealth to know two dialects and to know when to spend each.",
+   "bytes": 43392
+  },
+  {
+   "line": 9,
+   "file": "day12-line009.mp3",
+   "en": "Speaking of precise language, did you sign the apartment contract?",
+   "bytes": 37824
+  },
+  {
+   "line": 10,
+   "file": "day12-line010.mp3",
+   "en": "Not yet. It is in the commas of a contract that fortunes are lost and empires quietly change hands.",
+   "bytes": 63744
+  },
+  {
+   "line": 11,
+   "file": "day12-line011.mp3",
+   "en": "However precise the statute, a determined mind can drive a carriage through its definitions.",
+   "bytes": 52992
+  },
+  {
+   "line": 12,
+   "file": "day12-line012.mp3",
+   "en": "Not until the word 'reasonable' is defined does any clause containing it mean anything at all. My rent is 'reasonable'.",
+   "bytes": 65472
+  },
+  {
+   "line": 13,
+   "file": "day12-line013.mp3",
+   "en": "That is lawyer language. Did you get it checked?",
+   "bytes": 26304
+  },
+  {
+   "line": 14,
+   "file": "day12-line014.mp3",
+   "en": "My uncle read it. Little in legal language is decorative; every 'heretofore' was purchased with someone's lawsuit, he said.",
+   "bytes": 67584
+  },
+  {
+   "line": 15,
+   "file": "day12-line015.mp3",
+   "en": "And how is his health, your uncle?",
+   "bytes": 20544
+  },
+  {
+   "line": 16,
+   "file": "day12-line016.mp3",
+   "en": "What the doctor calls 'a little discomfort', the patient experiences as a small war. He is fighting bravely.",
+   "bytes": 61824
+  },
+  {
+   "line": 17,
+   "file": "day12-line017.mp3",
+   "en": "It is one of medicine's quiet arts to name a fear precisely and thereby shrink it.",
+   "bytes": 52608
+  },
+  {
+   "line": 18,
+   "file": "day12-line018.mp3",
+   "en": "Not until the Latin names were translated did he understand what had frightened him for weeks.",
+   "bytes": 46464
+  },
+  {
+   "line": 19,
+   "file": "day12-line019.mp3",
+   "en": "Rarely does a doctor say 'always' or 'never'; the body has never signed that contract.",
+   "bytes": 50688
+  },
+  {
+   "line": 20,
+   "file": "day12-line020.mp3",
+   "en": "Like your research paper, Sara. Any news?",
+   "bytes": 23808
+  },
+  {
+   "line": 21,
+   "file": "day12-line021.mp3",
+   "en": "What distinguishes scientific language is not its difficulty, but its refusal to say more than the evidence allows. My editor wants more than the evidence allows.",
+   "bytes": 83328
+  },
+  {
+   "line": 22,
+   "file": "day12-line022.mp3",
+   "en": "However beautiful the hypothesis, one ugly fact can kill it.",
+   "bytes": 37248
+  },
+  {
+   "line": 23,
+   "file": "day12-line023.mp3",
+   "en": "What the paper claimed cautiously, the press release announced triumphantly, and the truth stood between them, embarrassed.",
+   "bytes": 62208
+  },
+  {
+   "line": 24,
+   "file": "day12-line024.mp3",
+   "en": "The error bars, small print of the graph, were the only honest words on the page.",
+   "bytes": 39744
+  },
+  {
+   "line": 25,
+   "file": "day12-line025.mp3",
+   "en": "You are quoting my own paper back at me now.",
+   "bytes": 26688
+  },
+  {
+   "line": 26,
+   "file": "day12-line026.mp3",
+   "en": "That is what friends are for. Little is believed in science on authority alone; even Newton must show his working.",
+   "bytes": 69312
+  },
+  {
+   "line": 27,
+   "file": "day12-line027.mp3",
+   "en": "Fine. I will soften the press release and keep the error bars.",
+   "bytes": 35904
+  },
+  {
+   "line": 28,
+   "file": "day12-line028.mp3",
+   "en": "And I will count the commas in my contract before I sign it.",
+   "bytes": 29184
+  },
+  {
+   "line": 29,
+   "file": "day12-line029.mp3",
+   "en": "Look at us. Two people negotiating with language itself.",
+   "bytes": 34944
+  },
+  {
+   "line": 30,
+   "file": "day12-line030.mp3",
+   "en": "Rarely does a new metaphor enter the language politely; it kicks the door, and the dictionary follows. Let us kick some doors.",
+   "bytes": 73344
+  }
+ ]
+}
