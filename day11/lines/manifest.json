@@ -1,0 +1,113 @@
+{
+ "level": "c2",
+ "day": 11,
+ "count": 15,
+ "format": "mp3 mono 24kHz 64kbps",
+ "lines": [
+  {
+   "line": 1,
+   "file": "day11-line001.mp3",
+   "sentence_id": "c2-day11-s01",
+   "en": "What distinguishes scientific language is not its difficulty, but its refusal to say more than the evidence allows.",
+   "bytes": 57408
+  },
+  {
+   "line": 2,
+   "file": "day11-line002.mp3",
+   "sentence_id": "c2-day11-s02",
+   "en": "It is no coincidence that 'significant' in science means something smaller and stricter than in life.",
+   "bytes": 51840
+  },
+  {
+   "line": 3,
+   "file": "day11-line003.mp3",
+   "sentence_id": "c2-day11-s03",
+   "en": "Were every theory stated as precisely as nature demands, half the headlines would read 'perhaps'.",
+   "bytes": 50112
+  },
+  {
+   "line": 4,
+   "file": "day11-line004.mp3",
+   "sentence_id": "c2-day11-s04",
+   "en": "However beautiful the hypothesis, one ugly fact can kill it, and science is the graveyard of beautiful ideas.",
+   "bytes": 61632
+  },
+  {
+   "line": 5,
+   "file": "day11-line005.mp3",
+   "sentence_id": "c2-day11-s05",
+   "en": "Not until a result has survived its enemies is it allowed to call itself knowledge.",
+   "bytes": 44544
+  },
+  {
+   "line": 6,
+   "file": "day11-line006.mp3",
+   "sentence_id": "c2-day11-s06",
+   "en": "It is the custom of science to bury its errors in footnotes and its revolutions in plain sentences.",
+   "bytes": 50496
+  },
+  {
+   "line": 7,
+   "file": "day11-line007.mp3",
+   "sentence_id": "c2-day11-s07",
+   "en": "What the paper claimed cautiously, the press release announced triumphantly, and the truth stood between them, embarrassed.",
+   "bytes": 71616
+  },
+  {
+   "line": 8,
+   "file": "day11-line008.mp3",
+   "sentence_id": "c2-day11-s08",
+   "en": "The error bars, small print of the graph, were the only honest words on the page.",
+   "bytes": 46464
+  },
+  {
+   "line": 9,
+   "file": "day11-line009.mp3",
+   "sentence_id": "c2-day11-s09",
+   "en": "Little is believed in science on authority alone; even Newton must show his working.",
+   "bytes": 43968
+  },
+  {
+   "line": 10,
+   "file": "day11-line010.mp3",
+   "sentence_id": "c2-day11-s10",
+   "en": "Rarely does a scientist say 'proved'; the honest ones say 'supported', and mean it as praise.",
+   "bytes": 50880
+  },
+  {
+   "line": 11,
+   "file": "day11-line011.mp3",
+   "sentence_id": "c2-day11-s11",
+   "en": "What the referee's report lacks in kindness, it returns in usefulness, which is the bargain every scientist signs.",
+   "bytes": 55104
+  },
+  {
+   "line": 12,
+   "file": "day11-line012.mp3",
+   "sentence_id": "c2-day11-s12",
+   "en": "It is the glory of the scientific sentence that anyone, anywhere, can prove it wrong.",
+   "bytes": 47232
+  },
+  {
+   "line": 13,
+   "file": "day11-line013.mp3",
+   "sentence_id": "c2-day11-s13",
+   "en": "Were certainty required before publication, the journals would be empty and the conferences silent.",
+   "bytes": 48384
+  },
+  {
+   "line": 14,
+   "file": "day11-line014.mp3",
+   "sentence_id": "c2-day11-s14",
+   "en": "Not until the anomaly refused to disappear did anyone suspect it was trying to tell them something.",
+   "bytes": 51648
+  },
+  {
+   "line": 15,
+   "file": "day11-line015.mp3",
+   "sentence_id": "c2-day11-s15",
+   "en": "However inconvenient the result, the laboratory notebook does not negotiate.",
+   "bytes": 42048
+  }
+ ]
+}

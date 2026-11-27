@@ -1,0 +1,113 @@
+{
+ "level": "c2",
+ "day": 10,
+ "count": 15,
+ "format": "mp3 mono 24kHz 64kbps",
+ "lines": [
+  {
+   "line": 1,
+   "file": "day10-line001.mp3",
+   "sentence_id": "c2-day10-s01",
+   "en": "What the doctor calls 'a little discomfort', the patient experiences as a small war.",
+   "bytes": 42432
+  },
+  {
+   "line": 2,
+   "file": "day10-line002.mp3",
+   "sentence_id": "c2-day10-s02",
+   "en": "It is one of medicine's quiet arts to name a fear precisely and thereby shrink it.",
+   "bytes": 46656
+  },
+  {
+   "line": 3,
+   "file": "day10-line003.mp3",
+   "sentence_id": "c2-day10-s03",
+   "en": "Were the diagnosis given in plain words, it would frighten less and inform more.",
+   "bytes": 43584
+  },
+  {
+   "line": 4,
+   "file": "day10-line004.mp3",
+   "sentence_id": "c2-day10-s04",
+   "en": "However technical the vocabulary, every medical word was once invented to spare someone confusion.",
+   "bytes": 51456
+  },
+  {
+   "line": 5,
+   "file": "day10-line005.mp3",
+   "sentence_id": "c2-day10-s05",
+   "en": "Not until the Latin names were translated did the patient understand what had frightened him for weeks.",
+   "bytes": 49344
+  },
+  {
+   "line": 6,
+   "file": "day10-line006.mp3",
+   "sentence_id": "c2-day10-s06",
+   "en": "It is said that the word 'patient' describes both the person and the virtue required of them.",
+   "bytes": 44160
+  },
+  {
+   "line": 7,
+   "file": "day10-line007.mp3",
+   "sentence_id": "c2-day10-s07",
+   "en": "What the chart records in numbers, the nurse reads as a story of a difficult night.",
+   "bytes": 43392
+  },
+  {
+   "line": 8,
+   "file": "day10-line008.mp3",
+   "sentence_id": "c2-day10-s08",
+   "en": "The prognosis, hedged in three layers of caution, said everything and promised nothing.",
+   "bytes": 52224
+  },
+  {
+   "line": 9,
+   "file": "day10-line009.mp3",
+   "sentence_id": "c2-day10-s09",
+   "en": "Little in medicine is certain, but much is likely, and the language keeps the two apart.",
+   "bytes": 45888
+  },
+  {
+   "line": 10,
+   "file": "day10-line010.mp3",
+   "sentence_id": "c2-day10-s10",
+   "en": "Rarely does a doctor say 'always' or 'never'; the body has never signed that contract.",
+   "bytes": 52224
+  },
+  {
+   "line": 11,
+   "file": "day10-line011.mp3",
+   "sentence_id": "c2-day10-s11",
+   "en": "What the surgeon says to the family and what the surgeon says to the team are the same fact in two different languages.",
+   "bytes": 56640
+  },
+  {
+   "line": 12,
+   "file": "day10-line012.mp3",
+   "sentence_id": "c2-day10-s12",
+   "en": "It is a mercy of medical Latin that a patient can carry a frightening word for years without ever feeling its weight.",
+   "bytes": 58944
+  },
+  {
+   "line": 13,
+   "file": "day10-line013.mp3",
+   "sentence_id": "c2-day10-s13",
+   "en": "Were the body to speak in symptoms only, medicine would be a translation exercise with the highest stakes.",
+   "bytes": 55296
+  },
+  {
+   "line": 14,
+   "file": "day10-line014.mp3",
+   "sentence_id": "c2-day10-s14",
+   "en": "Not until the word 'chronic' was explained did he understand that the conversation had changed from cure to management.",
+   "bytes": 64704
+  },
+  {
+   "line": 15,
+   "file": "day10-line015.mp3",
+   "sentence_id": "c2-day10-s15",
+   "en": "However reassuring the percentage, the patient hears only the small number that might be them.",
+   "bytes": 46464
+  }
+ ]
+}
