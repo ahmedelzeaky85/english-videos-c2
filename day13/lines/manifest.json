@@ -1,0 +1,113 @@
+{
+ "level": "c2",
+ "day": 13,
+ "count": 15,
+ "format": "mp3 mono 24kHz 64kbps",
+ "lines": [
+  {
+   "line": 1,
+   "file": "day13-line001.mp3",
+   "sentence_id": "c2-day13-s01",
+   "en": "What is said at a dinner table matters less than what is carefully not said.",
+   "bytes": 38976
+  },
+  {
+   "line": 2,
+   "file": "day13-line002.mp3",
+   "sentence_id": "c2-day13-s02",
+   "en": "It is in the silences of a conversation that the truth usually sits, waiting to be noticed.",
+   "bytes": 48000
+  },
+  {
+   "line": 3,
+   "file": "day13-line003.mp3",
+   "sentence_id": "c2-day13-s03",
+   "en": "Were every thought spoken aloud, civilization would collapse before lunch.",
+   "bytes": 38976
+  },
+  {
+   "line": 4,
+   "file": "day13-line004.mp3",
+   "sentence_id": "c2-day13-s04",
+   "en": "However eloquent the speech, the pause before it was the part everyone remembered.",
+   "bytes": 43584
+  },
+  {
+   "line": 5,
+   "file": "day13-line005.mp3",
+   "sentence_id": "c2-day13-s05",
+   "en": "Not until her father stopped answering her letters did she understand what his silence had been saying for years.",
+   "bytes": 54912
+  },
+  {
+   "line": 6,
+   "file": "day13-line006.mp3",
+   "sentence_id": "c2-day13-s06",
+   "en": "It is a skill of old friends to share a silence without anyone reaching for a word.",
+   "bytes": 44928
+  },
+  {
+   "line": 7,
+   "file": "day13-line007.mp3",
+   "sentence_id": "c2-day13-s07",
+   "en": "What the letter left between its lines was the only part worth reading twice.",
+   "bytes": 36480
+  },
+  {
+   "line": 8,
+   "file": "day13-line008.mp3",
+   "sentence_id": "c2-day13-s08",
+   "en": "The answer he never gave followed her through three cities and two marriages.",
+   "bytes": 40704
+  },
+  {
+   "line": 9,
+   "file": "day13-line009.mp3",
+   "sentence_id": "c2-day13-s09",
+   "en": "Little is louder in a family than the subject nobody raises.",
+   "bytes": 37248
+  },
+  {
+   "line": 10,
+   "file": "day13-line010.mp3",
+   "sentence_id": "c2-day13-s10",
+   "en": "Rarely is silence empty; it is usually full of everything we were afraid to say.",
+   "bytes": 46656
+  },
+  {
+   "line": 11,
+   "file": "day13-line011.mp3",
+   "sentence_id": "c2-day13-s11",
+   "en": "What the family never discussed at dinner eventually discussed itself, in other rooms, in other voices.",
+   "bytes": 59520
+  },
+  {
+   "line": 12,
+   "file": "day13-line012.mp3",
+   "sentence_id": "c2-day13-s12",
+   "en": "It is possible to say 'I am fine' in a tone so silent that only the people who love you can hear it.",
+   "bytes": 57408
+  },
+  {
+   "line": 13,
+   "file": "day13-line013.mp3",
+   "sentence_id": "c2-day13-s13",
+   "en": "Were the unsaid to leave traces, some rooms would be impossible to breathe in.",
+   "bytes": 45120
+  },
+  {
+   "line": 14,
+   "file": "day13-line014.mp3",
+   "sentence_id": "c2-day13-s14",
+   "en": "Not until the letter ended with 'warm regards' instead of 'love' did she know the friendship was over.",
+   "bytes": 50688
+  },
+  {
+   "line": 15,
+   "file": "day13-line015.mp3",
+   "sentence_id": "c2-day13-s15",
+   "en": "However carefully we choose our words, it is the ones we swallow that choose us.",
+   "bytes": 42816
+  }
+ ]
+}

@@ -1,0 +1,113 @@
+{
+ "level": "c2",
+ "day": 14,
+ "count": 15,
+ "format": "mp3 mono 24kHz 64kbps",
+ "lines": [
+  {
+   "line": 1,
+   "file": "day14-line001.mp3",
+   "sentence_id": "c2-day14-s01",
+   "en": "What a proverb compresses into seven words, a philosopher might spend a book failing to say.",
+   "bytes": 48768
+  },
+  {
+   "line": 2,
+   "file": "day14-line002.mp3",
+   "sentence_id": "c2-day14-s02",
+   "en": "It is the fate of every wise saying to be quoted by people in situations it never imagined.",
+   "bytes": 50880
+  },
+  {
+   "line": 3,
+   "file": "day14-line003.mp3",
+   "sentence_id": "c2-day14-s03",
+   "en": "Were proverbs laws, we should all be wiser and considerably more contradictory.",
+   "bytes": 46080
+  },
+  {
+   "line": 4,
+   "file": "day14-line004.mp3",
+   "sentence_id": "c2-day14-s04",
+   "en": "However universal a proverb sounds, it was born in one village, on one particular afternoon.",
+   "bytes": 50112
+  },
+  {
+   "line": 5,
+   "file": "day14-line005.mp3",
+   "sentence_id": "c2-day14-s05",
+   "en": "Not until we are caught in the situation do we understand what the old saying meant.",
+   "bytes": 37824
+  },
+  {
+   "line": 6,
+   "file": "day14-line006.mp3",
+   "sentence_id": "c2-day14-s06",
+   "en": "It is said that experience is a comb life gives you after you have lost your hair.",
+   "bytes": 45504
+  },
+  {
+   "line": 7,
+   "file": "day14-line007.mp3",
+   "sentence_id": "c2-day14-s07",
+   "en": "What the grandmother answered every question with was a story, and the story was always right.",
+   "bytes": 48576
+  },
+  {
+   "line": 8,
+   "file": "day14-line008.mp3",
+   "sentence_id": "c2-day14-s08",
+   "en": "The proverb advises patience; its neighbor advises boldness; wisdom is knowing which street you live on.",
+   "bytes": 56640
+  },
+  {
+   "line": 9,
+   "file": "day14-line009.mp3",
+   "sentence_id": "c2-day14-s09",
+   "en": "Little of what we call common sense is common, and even less of it is sense.",
+   "bytes": 43008
+  },
+  {
+   "line": 10,
+   "file": "day14-line010.mp3",
+   "sentence_id": "c2-day14-s10",
+   "en": "Rarely does a proverb argue; it simply waits, certain that life will prove it soon enough.",
+   "bytes": 52032
+  },
+  {
+   "line": 11,
+   "file": "day14-line011.mp3",
+   "sentence_id": "c2-day14-s11",
+   "en": "What the proverb forgets to mention is when it does not apply, and that omission is where the damage is done.",
+   "bytes": 53952
+  },
+  {
+   "line": 12,
+   "file": "day14-line012.mp3",
+   "sentence_id": "c2-day14-s12",
+   "en": "It is the habit of proverbs to contradict each other cheerfully: look before you leap, but he who hesitates is lost.",
+   "bytes": 61824
+  },
+  {
+   "line": 13,
+   "file": "day14-line013.mp3",
+   "sentence_id": "c2-day14-s13",
+   "en": "Were every proverb followed strictly, we would never begin anything, never quit anything, and never speak at all.",
+   "bytes": 57408
+  },
+  {
+   "line": 14,
+   "file": "day14-line014.mp3",
+   "sentence_id": "c2-day14-s14",
+   "en": "Not until he gave the same advice to his own son did he finally hear what his father had been saying.",
+   "bytes": 46656
+  },
+  {
+   "line": 15,
+   "file": "day14-line015.mp3",
+   "sentence_id": "c2-day14-s15",
+   "en": "However old the saying, somewhere tonight it will be spoken for the first time and be exactly right.",
+   "bytes": 52416
+  }
+ ]
+}
