@@ -1,0 +1,113 @@
+{
+ "level": "c2",
+ "day": 17,
+ "count": 15,
+ "format": "mp3 mono 24kHz 64kbps",
+ "lines": [
+  {
+   "line": 1,
+   "file": "day17-line001.mp3",
+   "sentence_id": "c2-day17-s01",
+   "en": "What we call the truth is often the last lie standing after the others have been disproved.",
+   "bytes": 43200
+  },
+  {
+   "line": 2,
+   "file": "day17-line002.mp3",
+   "sentence_id": "c2-day17-s02",
+   "en": "It is easier to doubt everything than to examine anything.",
+   "bytes": 35712
+  },
+  {
+   "line": 3,
+   "file": "day17-line003.mp3",
+   "sentence_id": "c2-day17-s03",
+   "en": "Were certainty a virtue, the loudest among us would be saints.",
+   "bytes": 36672
+  },
+  {
+   "line": 4,
+   "file": "day17-line004.mp3",
+   "sentence_id": "c2-day17-s04",
+   "en": "However honest the witness, memory edits, and the edit always favors the teller.",
+   "bytes": 47232
+  },
+  {
+   "line": 5,
+   "file": "day17-line005.mp3",
+   "sentence_id": "c2-day17-s05",
+   "en": "Not until we doubt our own reasons do we deserve to doubt anyone else's.",
+   "bytes": 38976
+  },
+  {
+   "line": 6,
+   "file": "day17-line006.mp3",
+   "sentence_id": "c2-day17-s06",
+   "en": "It is a mark of education, said the old teacher, to entertain a thought without accepting it.",
+   "bytes": 47808
+  },
+  {
+   "line": 7,
+   "file": "day17-line007.mp3",
+   "sentence_id": "c2-day17-s07",
+   "en": "What the conspiracy offers that the truth cannot is the comfort of being secretly right.",
+   "bytes": 40320
+  },
+  {
+   "line": 8,
+   "file": "day17-line008.mp3",
+   "sentence_id": "c2-day17-s08",
+   "en": "The doubt, small as it was, outlived every certainty that tried to evict it.",
+   "bytes": 43584
+  },
+  {
+   "line": 9,
+   "file": "day17-line009.mp3",
+   "sentence_id": "c2-day17-s09",
+   "en": "Little is more exhausting than defending a truth nobody wants, against a lie everyone enjoys.",
+   "bytes": 56256
+  },
+  {
+   "line": 10,
+   "file": "day17-line010.mp3",
+   "sentence_id": "c2-day17-s10",
+   "en": "Rarely does doubt arrive announced; it comes quietly, sits in the corner, and watches.",
+   "bytes": 55104
+  },
+  {
+   "line": 11,
+   "file": "day17-line011.mp3",
+   "sentence_id": "c2-day17-s11",
+   "en": "What the believer calls faith and the doubter calls wishful thinking are, on paper, the same sentence.",
+   "bytes": 57600
+  },
+  {
+   "line": 12,
+   "file": "day17-line012.mp3",
+   "sentence_id": "c2-day17-s12",
+   "en": "It is not the strength of a belief that proves it; history is paved with certainties held by entire nations.",
+   "bytes": 55872
+  },
+  {
+   "line": 13,
+   "file": "day17-line013.mp3",
+   "sentence_id": "c2-day17-s13",
+   "en": "Were every doubtful claim to carry its probability printed beside it, conversation would slow to a crawl and be the better for it.",
+   "bytes": 67008
+  },
+  {
+   "line": 14,
+   "file": "day17-line014.mp3",
+   "sentence_id": "c2-day17-s14",
+   "en": "Not until the expert admitted 'I was wrong' did the audience trust anything else he said.",
+   "bytes": 45504
+  },
+  {
+   "line": 15,
+   "file": "day17-line015.mp3",
+   "sentence_id": "c2-day17-s15",
+   "en": "However comforting the lie, it charges interest; the truth, however painful, is paid only once.",
+   "bytes": 62400
+  }
+ ]
+}
