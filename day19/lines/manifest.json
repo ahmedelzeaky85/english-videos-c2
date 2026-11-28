@@ -1,0 +1,113 @@
+{
+ "level": "c2",
+ "day": 19,
+ "count": 15,
+ "format": "mp3 mono 24kHz 64kbps",
+ "lines": [
+  {
+   "line": 1,
+   "file": "day19-line001.mp3",
+   "sentence_id": "c2-day19-s01",
+   "en": "What a leader says once, the team hears forever; that is the burden of the microphone.",
+   "bytes": 46464
+  },
+  {
+   "line": 2,
+   "file": "day19-line002.mp3",
+   "sentence_id": "c2-day19-s02",
+   "en": "It is the privilege of leaders to be blamed for the weather, and their duty to carry an umbrella anyway.",
+   "bytes": 47808
+  },
+  {
+   "line": 3,
+   "file": "day19-line003.mp3",
+   "sentence_id": "c2-day19-s03",
+   "en": "Were authority simply a matter of being obeyed, the loudest dog would lead the pack.",
+   "bytes": 41280
+  },
+  {
+   "line": 4,
+   "file": "day19-line004.mp3",
+   "sentence_id": "c2-day19-s04",
+   "en": "However brilliant the vision, it dies the moment the leader stops listening.",
+   "bytes": 43008
+  },
+  {
+   "line": 5,
+   "file": "day19-line005.mp3",
+   "sentence_id": "c2-day19-s05",
+   "en": "Not until the crisis arrived did anyone learn who was leading and who was merely standing in front.",
+   "bytes": 53184
+  },
+  {
+   "line": 6,
+   "file": "day19-line006.mp3",
+   "sentence_id": "c2-day19-s06",
+   "en": "It is said that the best leaders are those whose people say, at the end: we did it ourselves.",
+   "bytes": 52032
+  },
+  {
+   "line": 7,
+   "file": "day19-line007.mp3",
+   "sentence_id": "c2-day19-s07",
+   "en": "What the new manager inherited was not a team but a silence, and the silence had a history.",
+   "bytes": 48000
+  },
+  {
+   "line": 8,
+   "file": "day19-line008.mp3",
+   "sentence_id": "c2-day19-s08",
+   "en": "The order was obeyed instantly, which should have worried him more than it did.",
+   "bytes": 39168
+  },
+  {
+   "line": 9,
+   "file": "day19-line009.mp3",
+   "sentence_id": "c2-day19-s09",
+   "en": "Little corrodes authority like a promise made carelessly and remembered precisely.",
+   "bytes": 44928
+  },
+  {
+   "line": 10,
+   "file": "day19-line010.mp3",
+   "sentence_id": "c2-day19-s10",
+   "en": "Rarely does a leader get the truth; they get the version the room believes they can bear.",
+   "bytes": 40512
+  },
+  {
+   "line": 11,
+   "file": "day19-line011.mp3",
+   "sentence_id": "c2-day19-s11",
+   "en": "What the team remembers is not the speech from the podium, but whether the leader ate last.",
+   "bytes": 44928
+  },
+  {
+   "line": 12,
+   "file": "day19-line012.mp3",
+   "sentence_id": "c2-day19-s12",
+   "en": "It is a test of leadership to be obeyed when you are wrong, and to have the wisdom to notice.",
+   "bytes": 45696
+  },
+  {
+   "line": 13,
+   "file": "day19-line013.mp3",
+   "sentence_id": "c2-day19-s13",
+   "en": "Were power always to tell the truth about itself, it would begin every sentence with 'conveniently for me'.",
+   "bytes": 58176
+  },
+  {
+   "line": 14,
+   "file": "day19-line014.mp3",
+   "sentence_id": "c2-day19-s14",
+   "en": "Not until the leader admitted the plan had failed did the team begin, at last, to save it.",
+   "bytes": 47616
+  },
+  {
+   "line": 15,
+   "file": "day19-line015.mp3",
+   "sentence_id": "c2-day19-s15",
+   "en": "However high the chair, it is still a chair; the person in it should occasionally sit on the floor with everyone else.",
+   "bytes": 54528
+  }
+ ]
+}
