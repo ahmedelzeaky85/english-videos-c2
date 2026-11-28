@@ -1,0 +1,113 @@
+{
+ "level": "c2",
+ "day": 25,
+ "count": 15,
+ "format": "mp3 mono 24kHz 64kbps",
+ "lines": [
+  {
+   "line": 1,
+   "file": "day25-line001.mp3",
+   "sentence_id": "c2-day25-s01",
+   "en": "What a life means is not found at its end, but built, brick by ordinary brick, along its way.",
+   "bytes": 60672
+  },
+  {
+   "line": 2,
+   "file": "day25-line002.mp3",
+   "sentence_id": "c2-day25-s02",
+   "en": "It is not the years we count but the moments that stopped the counting.",
+   "bytes": 38016
+  },
+  {
+   "line": 3,
+   "file": "day25-line003.mp3",
+   "sentence_id": "c2-day25-s03",
+   "en": "Were the meaning of life printed in a manual, we should complain the manual was too short.",
+   "bytes": 43968
+  },
+  {
+   "line": 4,
+   "file": "day25-line004.mp3",
+   "sentence_id": "c2-day25-s04",
+   "en": "However small the life, it is the only one its owner has, and that makes it infinite.",
+   "bytes": 49536
+  },
+  {
+   "line": 5,
+   "file": "day25-line005.mp3",
+   "sentence_id": "c2-day25-s05",
+   "en": "Not until the doctor said 'months, not years' did he discover how much living fits in a morning.",
+   "bytes": 49536
+  },
+  {
+   "line": 6,
+   "file": "day25-line006.mp3",
+   "sentence_id": "c2-day25-s06",
+   "en": "It is said that the two most important days in your life are the day you are born and the day you find out why.",
+   "bytes": 51072
+  },
+  {
+   "line": 7,
+   "file": "day25-line007.mp3",
+   "sentence_id": "c2-day25-s07",
+   "en": "What the old man taught his grandson was not how to live, but how to notice that he was alive.",
+   "bytes": 50112
+  },
+  {
+   "line": 8,
+   "file": "day25-line008.mp3",
+   "sentence_id": "c2-day25-s08",
+   "en": "The meaning of the journey, the pilgrims found, was mostly the other pilgrims.",
+   "bytes": 40128
+  },
+  {
+   "line": 9,
+   "file": "day25-line009.mp3",
+   "sentence_id": "c2-day25-s09",
+   "en": "Little matters at the end except the love we gave away while we had the chance.",
+   "bytes": 35904
+  },
+  {
+   "line": 10,
+   "file": "day25-line010.mp3",
+   "sentence_id": "c2-day25-s10",
+   "en": "Rarely does anyone lie on their deathbed wishing for one more meeting.",
+   "bytes": 36864
+  },
+  {
+   "line": 11,
+   "file": "day25-line011.mp3",
+   "sentence_id": "c2-day25-s11",
+   "en": "What the dying rarely mention is the work; what they mention is the faces, and the faces were available all along.",
+   "bytes": 61824
+  },
+  {
+   "line": 12,
+   "file": "day25-line012.mp3",
+   "sentence_id": "c2-day25-s12",
+   "en": "It is a common error to postpone the meaningful life until the convenient one is finished; the convenient one never finishes.",
+   "bytes": 59904
+  },
+  {
+   "line": 13,
+   "file": "day25-line013.mp3",
+   "sentence_id": "c2-day25-s13",
+   "en": "Were our days numbered on a screen above our heads, we would call the display morbid, and then we would finally live.",
+   "bytes": 66240
+  },
+  {
+   "line": 14,
+   "file": "day25-line014.mp3",
+   "sentence_id": "c2-day25-s14",
+   "en": "Not until the calendar emptied did he understand that a full life and a full schedule had never been the same thing.",
+   "bytes": 56064
+  },
+  {
+   "line": 15,
+   "file": "day25-line015.mp3",
+   "sentence_id": "c2-day25-s15",
+   "en": "However ordinary the day, someone, somewhere, would trade their whole future to live it.",
+   "bytes": 51264
+  }
+ ]
+}
