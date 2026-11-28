@@ -1,0 +1,113 @@
+{
+ "level": "c2",
+ "day": 22,
+ "count": 15,
+ "format": "mp3 mono 24kHz 64kbps",
+ "lines": [
+  {
+   "line": 1,
+   "file": "day22-line001.mp3",
+   "sentence_id": "c2-day22-s01",
+   "en": "What we cannot say, we are told, we cannot think; but the silence in my chest disagrees.",
+   "bytes": 47616
+  },
+  {
+   "line": 2,
+   "file": "day22-line002.mp3",
+   "sentence_id": "c2-day22-s02",
+   "en": "It is an old question whether language shapes thought or merely dresses it for the occasion.",
+   "bytes": 48000
+  },
+  {
+   "line": 3,
+   "file": "day22-line003.mp3",
+   "sentence_id": "c2-day22-s03",
+   "en": "Were our words the limits of our world, the wordless newborn would live nowhere at all.",
+   "bytes": 47616
+  },
+  {
+   "line": 4,
+   "file": "day22-line004.mp3",
+   "sentence_id": "c2-day22-s04",
+   "en": "However rich the vocabulary, grief still borrows the oldest words in the language.",
+   "bytes": 41856
+  },
+  {
+   "line": 5,
+   "file": "day22-line005.mp3",
+   "sentence_id": "c2-day22-s05",
+   "en": "Not until a feeling has a name can we discuss it; and not until we discuss it can we change it.",
+   "bytes": 51072
+  },
+  {
+   "line": 6,
+   "file": "day22-line006.mp3",
+   "sentence_id": "c2-day22-s06",
+   "en": "It is said that the Inuit have fifty words for snow, which is almost true, and entirely beautiful.",
+   "bytes": 51264
+  },
+  {
+   "line": 7,
+   "file": "day22-line007.mp3",
+   "sentence_id": "c2-day22-s07",
+   "en": "What the bilingual heart knows is that some sorrows can only be said in one of its two languages.",
+   "bytes": 51840
+  },
+  {
+   "line": 8,
+   "file": "day22-line008.mp3",
+   "sentence_id": "c2-day22-s08",
+   "en": "The committee debated for an hour, not over what to do, but over what to call it.",
+   "bytes": 45312
+  },
+  {
+   "line": 9,
+   "file": "day22-line009.mp3",
+   "sentence_id": "c2-day22-s09",
+   "en": "Little changes a mind like changing the name of the thing it feared.",
+   "bytes": 35328
+  },
+  {
+   "line": 10,
+   "file": "day22-line010.mp3",
+   "sentence_id": "c2-day22-s10",
+   "en": "Rarely do we speak our thoughts; we speak our words, and our thoughts must catch up later.",
+   "bytes": 46848
+  },
+  {
+   "line": 11,
+   "file": "day22-line011.mp3",
+   "sentence_id": "c2-day22-s11",
+   "en": "What the new word made possible was not a new thought, but the end of a long apology for an old one.",
+   "bytes": 52992
+  },
+  {
+   "line": 12,
+   "file": "day22-line012.mp3",
+   "sentence_id": "c2-day22-s12",
+   "en": "It is telling that we reach for metaphor precisely where thought runs out of road.",
+   "bytes": 41088
+  },
+  {
+   "line": 13,
+   "file": "day22-line013.mp3",
+   "sentence_id": "c2-day22-s13",
+   "en": "Were thinking dependent on grammar, no child would ever surprise us, and they surprise us daily.",
+   "bytes": 50496
+  },
+  {
+   "line": 14,
+   "file": "day22-line014.mp3",
+   "sentence_id": "c2-day22-s14",
+   "en": "Not until the emotion was named did it become manageable; unnamed, it had simply been the weather.",
+   "bytes": 51840
+  },
+  {
+   "line": 15,
+   "file": "day22-line015.mp3",
+   "sentence_id": "c2-day22-s15",
+   "en": "However many words a language owns, it is the silences between them that natives learn last.",
+   "bytes": 48960
+  }
+ ]
+}

@@ -1,0 +1,113 @@
+{
+ "level": "c2",
+ "day": 21,
+ "count": 15,
+ "format": "mp3 mono 24kHz 64kbps",
+ "lines": [
+  {
+   "line": 1,
+   "file": "day21-line001.mp3",
+   "sentence_id": "c2-day21-s01",
+   "en": "What the satirist murders with a smile, a thousand editorials could not wound with a sword.",
+   "bytes": 46272
+  },
+  {
+   "line": 2,
+   "file": "day21-line002.mp3",
+   "sentence_id": "c2-day21-s02",
+   "en": "It is the oldest defense of the powerful to be offended by the joke rather than shamed by the fact.",
+   "bytes": 56256
+  },
+  {
+   "line": 3,
+   "file": "day21-line003.mp3",
+   "sentence_id": "c2-day21-s03",
+   "en": "Were satire harmless, it would not be banned in quite so many palaces.",
+   "bytes": 37248
+  },
+  {
+   "line": 4,
+   "file": "day21-line004.mp3",
+   "sentence_id": "c2-day21-s04",
+   "en": "However absurd the caricature, the crowd recognizes the face before the name is read.",
+   "bytes": 46848
+  },
+  {
+   "line": 5,
+   "file": "day21-line005.mp3",
+   "sentence_id": "c2-day21-s05",
+   "en": "Not until the clown was arrested did the kingdom discover who had been telling the truth.",
+   "bytes": 42240
+  },
+  {
+   "line": 6,
+   "file": "day21-line006.mp3",
+   "sentence_id": "c2-day21-s06",
+   "en": "It is said that comedy equals tragedy plus time; satire is tragedy plus a deadline.",
+   "bytes": 56256
+  },
+  {
+   "line": 7,
+   "file": "day21-line007.mp3",
+   "sentence_id": "c2-day21-s07",
+   "en": "What the cartoon drew in four lines, the minister spent four years denying.",
+   "bytes": 39744
+  },
+  {
+   "line": 8,
+   "file": "day21-line008.mp3",
+   "sentence_id": "c2-day21-s08",
+   "en": "The satirist's apology, itself a masterpiece of the form, apologized for nothing at all.",
+   "bytes": 45696
+  },
+  {
+   "line": 9,
+   "file": "day21-line009.mp3",
+   "sentence_id": "c2-day21-s09",
+   "en": "Little exposes the absurd like taking it perfectly seriously.",
+   "bytes": 35328
+  },
+  {
+   "line": 10,
+   "file": "day21-line010.mp3",
+   "sentence_id": "c2-day21-s10",
+   "en": "Rarely does power laugh last; it laughs first, loudly, and then it checks who else is laughing.",
+   "bytes": 55680
+  },
+  {
+   "line": 11,
+   "file": "day21-line011.mp3",
+   "sentence_id": "c2-day21-s11",
+   "en": "What the regime could survive being accused of, it could not survive being laughed at.",
+   "bytes": 42816
+  },
+  {
+   "line": 12,
+   "file": "day21-line012.mp3",
+   "sentence_id": "c2-day21-s12",
+   "en": "It is the satirist's covenant with the audience: I will exaggerate, and you will know exactly where.",
+   "bytes": 48000
+  },
+  {
+   "line": 13,
+   "file": "day21-line013.mp3",
+   "sentence_id": "c2-day21-s13",
+   "en": "Were the cartoon truly unfair, the ministry would have ignored it; instead, it issued a denial in triplicate.",
+   "bytes": 59136
+  },
+  {
+   "line": 14,
+   "file": "day21-line014.mp3",
+   "sentence_id": "c2-day21-s14",
+   "en": "Not until the joke was repeated in parliament did the policy change; shame works faster than statistics.",
+   "bytes": 48768
+  },
+  {
+   "line": 15,
+   "file": "day21-line015.mp3",
+   "sentence_id": "c2-day21-s15",
+   "en": "However sharp the satire, its target is never the person but the pretense; the person is merely where the pretense lives.",
+   "bytes": 70272
+  }
+ ]
+}
