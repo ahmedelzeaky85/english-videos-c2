@@ -1,0 +1,113 @@
+{
+ "level": "c2",
+ "day": 28,
+ "count": 15,
+ "format": "mp3 mono 24kHz 64kbps",
+ "lines": [
+  {
+   "line": 1,
+   "file": "day28-line001.mp3",
+   "sentence_id": "c2-day28-s01",
+   "en": "What a goodbye costs is measured only later, in the small change of ordinary days.",
+   "bytes": 48768
+  },
+  {
+   "line": 2,
+   "file": "day28-line002.mp3",
+   "sentence_id": "c2-day28-s02",
+   "en": "It is said that every ending is a beginning in disguise, usually a disguise so good we grieve anyway.",
+   "bytes": 56448
+  },
+  {
+   "line": 3,
+   "file": "day28-line003.mp3",
+   "sentence_id": "c2-day28-s03",
+   "en": "Were we warned how last the last time would be, we would never have been so casual about it.",
+   "bytes": 45504
+  },
+  {
+   "line": 4,
+   "file": "day28-line004.mp3",
+   "sentence_id": "c2-day28-s04",
+   "en": "However long the farewell, it always ends one sentence too early.",
+   "bytes": 38976
+  },
+  {
+   "line": 5,
+   "file": "day28-line005.mp3",
+   "sentence_id": "c2-day28-s05",
+   "en": "Not until the train moves does the platform realize what it held.",
+   "bytes": 37056
+  },
+  {
+   "line": 6,
+   "file": "day28-line006.mp3",
+   "sentence_id": "c2-day28-s06",
+   "en": "It is the custom of endings to arrive disguised as an ordinary Tuesday.",
+   "bytes": 40320
+  },
+  {
+   "line": 7,
+   "file": "day28-line007.mp3",
+   "sentence_id": "c2-day28-s07",
+   "en": "What the letter said was goodbye; what it meant was thank you; what it achieved was both.",
+   "bytes": 53760
+  },
+  {
+   "line": 8,
+   "file": "day28-line008.mp3",
+   "sentence_id": "c2-day28-s08",
+   "en": "The last page of a beloved book is turned more slowly than any other, as if the turning could be refused.",
+   "bytes": 52416
+  },
+  {
+   "line": 9,
+   "file": "day28-line009.mp3",
+   "sentence_id": "c2-day28-s09",
+   "en": "Little is harder to pronounce than a final word, and nothing is easier to postpone.",
+   "bytes": 48192
+  },
+  {
+   "line": 10,
+   "file": "day28-line010.mp3",
+   "sentence_id": "c2-day28-s10",
+   "en": "Rarely do we say goodbye well; mostly we say it later, in our heads, perfectly, when nobody is there.",
+   "bytes": 63744
+  },
+  {
+   "line": 11,
+   "file": "day28-line011.mp3",
+   "sentence_id": "c2-day28-s11",
+   "en": "What the empty chair teaches is that presence was the gift all along, disguised as routine.",
+   "bytes": 48192
+  },
+  {
+   "line": 12,
+   "file": "day28-line012.mp3",
+   "sentence_id": "c2-day28-s12",
+   "en": "It is possible to leave a place without ever leaving it, which is why airports are full of people who are still at home.",
+   "bytes": 58176
+  },
+  {
+   "line": 13,
+   "file": "day28-line013.mp3",
+   "sentence_id": "c2-day28-s13",
+   "en": "Were every goodbye known to be the last, we would never leave; mercifully, we suspect nothing, and so we live.",
+   "bytes": 60864
+  },
+  {
+   "line": 14,
+   "file": "day28-line014.mp3",
+   "sentence_id": "c2-day28-s14",
+   "en": "Not until the door closed behind the visitor did the house remember it was old.",
+   "bytes": 41664
+  },
+  {
+   "line": 15,
+   "file": "day28-line015.mp3",
+   "sentence_id": "c2-day28-s15",
+   "en": "However practiced the farewell, the arms learn nothing; every goodbye is the first.",
+   "bytes": 48000
+  }
+ ]
+}
