@@ -1,0 +1,113 @@
+{
+ "level": "c2",
+ "day": 23,
+ "count": 15,
+ "format": "mp3 mono 24kHz 64kbps",
+ "lines": [
+  {
+   "line": 1,
+   "file": "day23-line001.mp3",
+   "sentence_id": "c2-day23-s01",
+   "en": "What English is becoming belongs less and less to the English, and they are not always pleased.",
+   "bytes": 50688
+  },
+  {
+   "line": 2,
+   "file": "day23-line002.mp3",
+   "sentence_id": "c2-day23-s02",
+   "en": "It is predicted that tomorrow's global English will be nobody's mother tongue and everybody's tool.",
+   "bytes": 49920
+  },
+  {
+   "line": 3,
+   "file": "day23-line003.mp3",
+   "sentence_id": "c2-day23-s03",
+   "en": "Were Shakespeare to read a text message, he would first despair, and then, being Shakespeare, steal from it.",
+   "bytes": 54528
+  },
+  {
+   "line": 4,
+   "file": "day23-line004.mp3",
+   "sentence_id": "c2-day23-s04",
+   "en": "However fiercely the guardians defend the gate, the language flows around them like water around stones.",
+   "bytes": 51840
+  },
+  {
+   "line": 5,
+   "file": "day23-line005.mp3",
+   "sentence_id": "c2-day23-s05",
+   "en": "Not until the dictionary admits a word has it already been alive in the streets for years.",
+   "bytes": 41856
+  },
+  {
+   "line": 6,
+   "file": "day23-line006.mp3",
+   "sentence_id": "c2-day23-s06",
+   "en": "It is estimated that a new word enters English every two hours, though most leave by the back door.",
+   "bytes": 48000
+  },
+  {
+   "line": 7,
+   "file": "day23-line007.mp3",
+   "sentence_id": "c2-day23-s07",
+   "en": "What the internet did to English in twenty years, printing did in two hundred, and gossip in two thousand.",
+   "bytes": 56256
+  },
+  {
+   "line": 8,
+   "file": "day23-line008.mp3",
+   "sentence_id": "c2-day23-s08",
+   "en": "The purist's complaint, itself written in a Latinized, Frenchified, mongrel tongue, was delicious.",
+   "bytes": 60096
+  },
+  {
+   "line": 9,
+   "file": "day23-line009.mp3",
+   "sentence_id": "c2-day23-s09",
+   "en": "Little is certain about the English of 2100, except that it will embarrass the English of today.",
+   "bytes": 56256
+  },
+  {
+   "line": 10,
+   "file": "day23-line010.mp3",
+   "sentence_id": "c2-day23-s10",
+   "en": "Rarely has a language been so loved, so hated, and so thoroughly remodeled by its tenants.",
+   "bytes": 54336
+  },
+  {
+   "line": 11,
+   "file": "day23-line011.mp3",
+   "sentence_id": "c2-day23-s11",
+   "en": "What the classroom teaches as rules, the street treats as suggestions, and the street is winning.",
+   "bytes": 49920
+  },
+  {
+   "line": 12,
+   "file": "day23-line012.mp3",
+   "sentence_id": "c2-day23-s12",
+   "en": "It is the fate of every living language to be rescued by people who were told they were ruining it.",
+   "bytes": 48000
+  },
+  {
+   "line": 13,
+   "file": "day23-line013.mp3",
+   "sentence_id": "c2-day23-s13",
+   "en": "Were English to freeze tomorrow in its present form, it would be the first thing about the modern world to do so.",
+   "bytes": 55488
+  },
+  {
+   "line": 14,
+   "file": "day23-line014.mp3",
+   "sentence_id": "c2-day23-s14",
+   "en": "Not until the foreign learner corrected the native speaker did the office admit the language had moved on.",
+   "bytes": 44928
+  },
+  {
+   "line": 15,
+   "file": "day23-line015.mp3",
+   "sentence_id": "c2-day23-s15",
+   "en": "However global English becomes, it will always be a little foreign to everyone, which is precisely why it works.",
+   "bytes": 55488
+  }
+ ]
+}
